@@ -133,4 +133,4 @@ Each Revit write is one undoable step (Ctrl+Z in Revit). The skill never saves y
 AutoConst Source Available License: free to use, including commercially within your own organisation. You may
 not resell or rebrand it. See [LICENSE](LICENSE).
 
-Built by Hamza Jabbar, [hamzajabbar.online](https://hamzajabbar.online)
+Built by Hamza Jabbar, [thehamzajabbar.com](https://thehamzajabbar.com)
